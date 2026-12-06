@@ -2,41 +2,6 @@
  "user": "euddys-deleon",
  "days": [
   {
-   "date": "2025-11-30",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-01",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-02",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-03",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-04",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-05",
-   "level": 0,
-   "count": 0
-  },
-  {
-   "date": "2025-12-06",
-   "level": 0,
-   "count": 0
-  },
-  {
    "date": "2025-12-07",
    "level": 0,
    "count": 0
@@ -1853,22 +1818,26 @@
   },
   {
    "date": "2026-12-05",
+   "level": 1,
+   "count": 1
+  },
+  {
+   "date": "2026-12-06",
    "level": 0,
    "count": 0
   }
  ],
  "stats": {
-  "total": 28,
+  "total": 29,
   "best_day": {
    "date": "2026-11-23",
    "level": 4,
    "count": 5
   },
-  "longest_streak": 16,
-  "current_streak": 16,
-  "active_days": 17,
+  "longest_streak": 17,
+  "current_streak": 17,
+  "active_days": 18,
   "monthly": {
-   "2025-11": 0,
    "2025-12": 0,
    "2026-01": 0,
    "2026-02": 0,
@@ -1881,7 +1850,7 @@
    "2026-09": 0,
    "2026-10": 0,
    "2026-11": 20,
-   "2026-12": 7
+   "2026-12": 8
   }
  }
 }
